@@ -1,5 +1,8 @@
 # React + Vite
 
+`Project 6`
+You can view a live version [here](https://chanwari-chawki.github.io/Tailwind-Shoes/).
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
