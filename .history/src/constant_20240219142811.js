@@ -1,0 +1,37 @@
+export const SIZES = [36,37,38,39,40,41,42,43,44,45,46]
+export const QTY = [1,2,3,4,5,6,7,8,9,10]
+
+export const SHOES = [
+  {
+    id: "1",
+    src: "nike1",
+    className: "bg-[#DDCEFD]",
+    title: "Nike Air Vapor",
+    description: "",
+    price: ""
+  },
+  {
+    id: "2",
+    src: "nike2",
+    className: "bg-[#DAFFA2]",
+    title: "Nike Air ",
+    description: "",
+    price: ""
+  },
+  {
+    id: "",
+    src: "",
+    className: "bg-[#FCC4EA]",
+    title: "",
+    description: "",
+    price: ""
+  },
+  {
+    id: "",
+    src: "",
+    className: "bg-[#DDCEFD]",
+    title: "",
+    description: "",
+    price: ""
+  }
+]

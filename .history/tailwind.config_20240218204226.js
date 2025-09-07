@@ -1,0 +1,27 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      keyFrames: {
+        wiggle: {
+          "0%": {Transform: "rotate(-3deg)"},
+          "100%": {Transform: "rotate(3deg)"},
+        },
+        float: {
+          "0%": {Transform: "Translate(0)"},
+          "100%": {Transform: "Translate(-10px)"},
+        }
+      },
+      animation : {
+        wiggle: "wiggle 1s ease-in-out in",
+        float: "float 4s infinite"
+      }
+    },
+  },
+  plugins: [],
+}
+

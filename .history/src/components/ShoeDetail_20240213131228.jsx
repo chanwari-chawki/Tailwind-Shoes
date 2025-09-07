@@ -1,0 +1,9 @@
+
+export function ShoeDetail() {
+  return (
+  <div>
+    <div className="flex-1 bg-red-300"></div>
+    <div className="flex-1 bg-red-300"></div>
+  </div>
+  );
+}
