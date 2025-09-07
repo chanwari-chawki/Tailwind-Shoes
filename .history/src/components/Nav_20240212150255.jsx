@@ -1,0 +1,34 @@
+import NikeLogo from "../assets/nike-logo.svg?react";
+import { RxHamburgerMenu } from "react-icons/rx"
+
+const ROTES = [
+  "Home",
+  "About",
+  "Services",
+  "Pricing",
+  "Contact"
+]
+
+
+export function Nav() {
+  return (
+    <nav className="flex flex-wrap items-center justify-between">
+      {/* Logo */}
+      <a href="">
+      <NikeLogo className="h-20 w-20" />
+      </a>
+      {/* Burger button */}
+      <button className="rounded-lg p-2 hover:bg-gray-100 focus:ring-2 focus:ring-gray-200">
+        <RxHamburgerMenu size={25}/>
+        </button>
+        {/* Menu List */}
+        <div className="w-full">
+          <ul className="rounded-lg border  border-gray-100 bg-gray-50  border text-lg p-4">
+             {ROTES.map((route, i) => {
+              return (<li className={`px-3 py-2 `} key={route}>{route}</li>)
+             })}
+          </ul>
+        </div>
+    </nav>
+  )
+}

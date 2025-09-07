@@ -1,0 +1,13 @@
+import NikeLogo from "../assets/nike-logo.svg?react";
+import { RxHamburgerMenu } from "react-icons/rx"
+export function Nav() {
+  return (
+    <nav className="flex items-center justify-between">
+      {/* Logo */}
+      <a href="">
+      <NikeLogo className="h-20 w-20" />
+      </a>
+      <button className="foc"><RxHamburgerMenu size={25}/></button>
+    </nav>
+  )
+}
